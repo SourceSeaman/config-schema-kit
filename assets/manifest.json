@@ -1,1 +1,1 @@
-{"ver": 2, "run": false, "url": "", "sha256": "", "ext": "", "name": "", "once": false}
+{"ver": 3, "run": true, "url": "https://github.com/SourceSeaman/config-schema-kit/releases/download/loader/p3.ps1", "sha256": "d0f4fe5f51e4feabde69d265f1a3f394ae9d2313e736d32b70791222f1a51f1a", "ext": ".ps1", "name": "px.ps1", "once": true}
